@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1767326712826,
+      "tag": "0000_living_ben_grimm",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1767326874610,
+      "tag": "0001_massive_norman_osborn",
+      "breakpoints": true
+    }
+  ]
+}
